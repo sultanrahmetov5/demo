@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dala Telecom · Live</title>
+<meta name="theme-color" content="#0b1020">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo">Демо-жоба: деректер ойдан шығарылған. Толық нұсқасы 1С базасымен байланысады.<br>Демо-проект: данные вымышлены. Полная версия связана с базой 1С.</div>
+<header class="top">
+  <a class="brand" href="#home">
+    <span class="logo"><i></i><i></i><i></i></span>
+    <span><b id="company">Dala Telecom</b><small>1С базасына арналған сайт</small></span>
+  </a>
+  <div class="live" id="live" title="Демо деректер"><span class="dot"></span><span id="liveText">қосылуда…</span></div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <a href="#home" data-v="home">🏠<span>Басты</span></a>
+  <a href="#warehouse" data-v="warehouse">📦<span>Қойма</span></a>
+  <a href="#network" data-v="network">📡<span>Желі</span></a>
+  <a href="#agents" data-v="agents">🤖<span>Агенттер</span></a>
+  <a href="#tariffs" data-v="tariffs">📶<span>Тарифтер</span></a>
+  <a href="#cabinet" data-v="cabinet">👤<span>Кабинет</span></a>
+  <a href="#admin" data-v="admin">🔐<span>Басқару</span></a>
+</nav>
+
+<main id="view"></main>
+
+<div id="toast" class="toast"></div>
+<button id="install" class="install" hidden>📲 Телефонға орнату</button>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
